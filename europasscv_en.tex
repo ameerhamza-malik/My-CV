@@ -1,0 +1,158 @@
+\documentclass[english,a4paper]{europasscv}
+
+\usepackage[english]{babel}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\begin{document}
+
+  \begin{europasscv}
+
+    %----------------------------------------------------------------------------------------
+    %	PERSONAL INFORMATION
+    %----------------------------------------------------------------------------------------
+    \ecvname{Malik Ameer Hamza}
+    \ecvaddress{Rawalpindi, Punjab, Pakistan}
+    \ecvmobile{+92 320 5516877}
+    \ecvemail{malikameerhamzaqtb@gmail.com}
+    \ecvlinkedinpage{https://linkedin.com/in/malik-ameer-hamza-awan}
+    \ecvgithubpage{https://github.com/ameerhamza-malik}
+    \ecvpersonalinfo
+
+    %----------------------------------------------------------------------------------------
+    %	PROFESSIONAL SUMMARY
+    %----------------------------------------------------------------------------------------
+    \ecvsection{Professional Summary}
+    \ecvitem{}{Polyglot Software Engineer with a strong Cybersecurity foundation (CGPA 3.95) and hands-on experience across JavaScript/TypeScript, Python, Dart (Flutter), and Java. Builds and tests production software with Jest, GitHub pipelines, and AWS-backed deployments while keeping security and reliability in focus. Supports enterprise-scale operations and collaborates with distributed teams to ship features quickly and improve systems continuously. Open to relocation and ready to contribute immediately in a security-focused engineering or DevSecOps role.}
+
+    %----------------------------------------------------------------------------------------
+    %	WORK EXPERIENCE
+    %----------------------------------------------------------------------------------------
+    \ecvsection{Work Experience}
+
+    \ecvtitle{Feb 2026 -- Present}{Polyglot Software Engineer}
+    \ecvitem{Employer}{Cowlar Design Studios (YC W17), Islamabad}
+    \ecvitem{Description}{
+      \begin{itemize}[leftmargin=*, nosep]
+        \item Develop features and maintain web and mobile applications using JavaScript/TypeScript, Vue, React, and Flutter.
+        \item Author and maintain unit and integration tests with Jest to ensure code quality and prevent regressions.
+        \item Use AWS general services to manage enterprise-level deployments across development, staging, and production environments.
+        \item Support enterprise-scale factory operations for hundreds of operators working on hundreds of fiber orders, keeping role management, data flow, and production tracking reliable across the full workflow.
+        \item Use Git and GitHub pipelines (CI) to automate builds, tests, and deployments.
+        \item Apply security-first practices to code and pipelines, performing threat-aware code reviews and fixing vulnerabilities early in the SDLC.
+      \end{itemize}
+    }
+
+    \ecvtitle{Jul 2025 -- Sep 2025}{Network Security Intern}
+    \ecvitem{Employer}{SnSkies, Islamabad}
+    \ecvitem{Description}{
+      \begin{itemize}[leftmargin=*, nosep]
+        \item Deployed resilient network architecture (iBGP/eBGP/HSRP) to increase availability and redundancy.
+        \item Hardened 15+ Docker containers with CIS benchmarks (70\% reduction in identified vulnerabilities) and integrated Zeek and Wazuh for real-time detection and response.
+      \end{itemize}
+    }
+
+    \ecvtitle{Jun 2025 -- Jul 2025}{QA Analyst Intern}
+    \ecvitem{Employer}{Emumba, Islamabad}
+    \ecvitem{Description}{
+      \begin{itemize}[leftmargin=*, nosep]
+        \item Automated regression testing with Selenium and JIRA, cutting manual testing time by 50\% and improving defect detection.
+      \end{itemize}
+    }
+
+    \ecvtitle{Jul 2024 -- Aug 2024}{Application Security Intern}
+    \ecvitem{Employer}{Trillium Information Security Systems, Rawalpindi}
+    \ecvitem{Description}{
+      \begin{itemize}[leftmargin=*, nosep]
+        \item Conducted red-team simulations and collaborated with developers to remediate high-risk vulnerabilities.
+        \item Built custom Frida hooks to bypass RootBeer checks and uncover hidden implementation flaws.
+      \end{itemize}
+    }
+
+    \ecvtitle{Jun 2024 -- Jul 2024}{Intern – Cybersecurity R\&D}
+    \ecvitem{Employer}{Protect Lab, Islamabad}
+    \ecvitem{Description}{
+      \begin{itemize}[leftmargin=*, nosep]
+        \item Architected an agentless monitoring utility using Python and Active Directory to provide visibility into 10+ endpoints.
+      \end{itemize}
+    }
+
+    %----------------------------------------------------------------------------------------
+    %	EDUCATION
+    %----------------------------------------------------------------------------------------
+    \ecvsection{Education and Training}
+
+    \ecvtitle{Aug 2022 -- Present}{Bachelor of Science in Cyber Security}
+    \ecvitem{Institution}{FAST-NUCES, Islamabad}
+    \ecvitem{Description}{
+      \begin{itemize}[leftmargin=*, nosep]
+        \item Awarded 5 Gold and 2 Silver medals for academic excellence with a CGPA of 3.95 out of 4.00.
+        \item Recognized as a Gold Medalist of the 2022 batch.
+        \item Achieved Rector's List recognition in Fall 2023 and Spring 2024.
+      \end{itemize}
+    }
+
+    %----------------------------------------------------------------------------------------
+    %	PROJECTS
+    %----------------------------------------------------------------------------------------
+    \ecvsection{Projects}
+
+    \ecvtitle{}{Multi-Modal Medical RAG Assistant}
+    \ecvitem{Stack}{Python, Zilliz, Firebase, OpenAI CLIP, GPT-4o-mini}
+    \ecvitem{Description}{
+      \begin{itemize}[leftmargin=*, nosep]
+        \item Engineered a high-precision RAG pipeline to ingest medical journals/PDFs, extracting text, tables, and images.
+        \item Implemented multi-modal vector search using OpenAI CLIP for image embeddings and Zilliz as the vector DB.
+        \item Integrated GPT-4o-mini to synthesize clinically reliable answers and cross-verify context-to-image matches.
+      \end{itemize}
+    }
+
+    \ecvtitle{}{Factory Operating System (FOS)}
+    \ecvitem{Stack}{Full-stack web and mobile application}
+    \ecvitem{Description}{
+      \begin{itemize}[leftmargin=*, nosep]
+        \item Built and maintain the software platform running a fiber-manufacturing factory floor (role management, tracking, data flow).
+      \end{itemize}
+    }
+
+    \ecvtitle{}{Tayari Shayari (tayarishayari.com)}
+    \ecvitem{Stack}{TypeScript, Node.js, MongoDB, Vercel}
+    \ecvitem{Description}{
+      \begin{itemize}[leftmargin=*, nosep]
+        \item Built and deployed a full-stack education platform for university entry-test preparation.
+      \end{itemize}
+    }
+
+    \ecvtitle{}{Detection of Encrypted Traffic Analysis}
+    \ecvitem{Stack}{AI/ML, JA4, DoH, XGBoost, Random Forest}
+    \ecvitem{Description}{
+      \begin{itemize}[leftmargin=*, nosep]
+        \item Analyzed 50GB+ of encrypted traffic to detect APTs and DoH tunneling, achieving 96\% accuracy using ML-driven approaches wrapped in a One-vs-Rest strategy mapped to MITRE ATT\&CK.
+      \end{itemize}
+    }
+
+    %----------------------------------------------------------------------------------------
+    %	DIGITAL SKILLS (Europass specific section for technical skills)
+    %----------------------------------------------------------------------------------------
+    \ecvsection{Digital Skills}
+    
+    \ecvitem{Programming}{Python, JavaScript, Dart (Flutter), C/C++}
+    \ecvitem{Web/Frameworks}{React, Vue, Flutter, Next.js}
+    \ecvitem{Testing \& CI}{Jest, Selenium, GitHub Actions / Pipelines, Jenkins}
+    \ecvitem{AI, ML \& LLMs}{RAG Architecture, OpenAI CLIP, GPT-4o-mini, XGBoost, Random Forest, custom neural nets}
+    \ecvitem{Security}{Behavioral baselining, JA4 feature engineering, Nmap, Wazuh, Zeek, Burp Suite, Wireshark, Snort, Suricata, OpenVAS, Frida}
+    \ecvitem{Cloud Security}{AWS IAM, Organizations/SCPs, STS, KMS, Secrets Manager, CloudTrail, CloudWatch, GuardDuty, Macie, WAF}
+    \ecvitem{Infrastructure}{Docker, pfSense, Active Directory, Zilliz (Vector DB), iBGP, eBGP, OSPF}
+    \ecvitem{Certifications}{AWS Academy Graduate Badges: Cloud Security Builder, Cloud Security Foundations, Microservices \& CI/CD Pipeline Builder, Cloud Web Application Builder, Cloud Foundations}
+
+    %----------------------------------------------------------------------------------------
+    %	PERSONAL SKILLS
+    %----------------------------------------------------------------------------------------
+    \ecvsection{Personal Skills}
+
+    \ecvitem{Mother tongue(s)}{Urdu}
+    \ecvitem{Other language(s)}{English (C1/C2 Professional Working Proficiency)}
+
+  \end{europasscv}
+
+\end{document}
